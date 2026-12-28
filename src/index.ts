@@ -167,10 +167,8 @@ module.exports = function (app: any) {
           )
         )
 
-        setTimeout(function () {
-          app.debug('sending command %j', commandPgn)
-          app.emit('nmea2000JsonOut', commandPgn)
-        }, 1000)
+        app.debug('sending command %j', commandPgn)
+        app.emit('nmea2000JsonOut', commandPgn)
       }
     }
 
